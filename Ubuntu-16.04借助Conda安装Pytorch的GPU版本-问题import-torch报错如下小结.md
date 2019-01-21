@@ -42,7 +42,8 @@
 
 10.为anaconda弄一个虚拟环境。conda create -n pytorch
 
-11.安装pytorch, 在官网http://pytorch.org/选一个你的当前的配置。然后就有个命令，你在你的命令行输入这个命令即可。我是这个conda install pytorch torchvision -c pytorch
+11.安装pytorch, 在官网http://pytorch.org/选一个你的当前的配置。然后就有个命令，你在你的命令行输入这个命令即可。
+   **conda install pytorch torchvision -c pytorch**
 
 12.测试torch。
 
