@@ -3,7 +3,8 @@
 
 2.安装显卡驱动。这个也可以不用，在第三步的时候选择自动安装。在 http://www.nvidia.com/Download/index.aspx 官网上找到你对应的显卡的驱动版本号，然后用apt-get install nvidia-xxx来安装驱动。
 
-3.安装Cuda8。为了避免后面可能出现的麻烦，建议先安装一些依赖apt-get install libglu1-mesa libxi-dev libxmu-dev libglu1-mesa-dev。然后安装Cuda8:去官网下载https://developer.nvidia.com/cuda-downloads。根据自己的电脑情况，选择的时候注意选runfile,可是现在早都到了9.1了，但是为了保险起见，我还是选择8.0，用这个命令下载wget https://developer.nvidia.com/compute/cuda/8.0/Prod2/local_installers/cuda_8.0.61_375.26_linux-run，下载下来之后是一个.sh文件，运行这个文件就开始安装了，后面会出现条款，全部同意即可。不过中间有一步，如果你通过2自己安装过驱动了就不用安装了，如果没有就安装。
+3.安装Cuda8。为了避免后面可能出现的麻烦，建议先安装一些依赖apt-get install libglu1-mesa libxi-dev libxmu-dev libglu1-mesa-dev。然后安装Cuda8:去官网下载https://developer.nvidia.com/cuda-downloads。
+根据自己的电脑情况，选择的时候注意选runfile,可是现在早都到了9.1了，但是为了保险起见，我还是选择8.0，用这个命令下载wget https://developer.nvidia.com/compute/cuda/8.0/Prod2/local_installers/cuda_8.0.61_375.26_linux-run，下载下来之后是一个.sh文件，运行这个文件就开始安装了，后面会出现条款，全部同意即可。不过中间有一步，如果你通过2自己安装过驱动了就不用安装了，如果没有就安装。
 
 4.设置cuda的环境变量。 在~/.bashrc中的末尾添加：
 
